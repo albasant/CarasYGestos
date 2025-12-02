@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3E5F5">
+
+    <GridLayout
+        android:columnCount="1"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvTitleInstructions"
+            android:text="Instrucciones del juego"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2E2E2E"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvInstructions"
+            android:text="JUEGO DE 1 JUGADOR:\nEn este modo, el jugador verá una carta aleatoria con un deporte, animal u objeto. El objetivo es adivinar mentalmente o practicar gestos actuando la palabra. Este modo es ideal para practicar o jugar solo.\n\nJUEGO MULTIJUGADOR:\nUn jugador saca una carta y debe actuarla sin hablar. Los demás jugadores deben adivinar lo que representa antes de que el tiempo termine. El jugador que actúa no puede decir palabras, sonidos reales ni señalar objetos directamente. Cada acierto suma puntos y luego se rota el turno entre los jugadores.\n\nPISTAS IMPORTANTES:\n• Las cartas de animales siempre están en singular.\n• Todas las cartas están en minúsculas.\n• Todas las cartas son de una sola palabra.\n• Los objetos están principalmente en singular.\n• Las imágenes de deportes corresponden casi siempre al nombre del deporte.\n\nDiviértete jugando y adivinando!"
+            android:textSize="16sp"
+            android:textColor="#424242"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp" />
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnBackHomeFromInstructions"
+                android:text="Inicio"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:backgroundTint="#81C784"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+    </GridLayout>
+</ScrollView>

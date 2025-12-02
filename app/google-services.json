@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "531663283930",
+    "project_id": "carasygestos-b3cf2",
+    "storage_bucket": "carasygestos-b3cf2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531663283930:android:bd48bc46bdab6e874ee7e3",
+        "android_client_info": {
+          "package_name": "com.example.carasygestos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTxT7kWXah7L3drULloJs_La7Qm0Uo46A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

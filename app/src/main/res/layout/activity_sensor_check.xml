@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sensor_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF3E0"
+    android:padding="20dp">
+
+    <!-- Texto de instrucciones -->
+    <TextView
+        android:id="@+id/tvHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mueve el celular suavemente hasta que la esfera quede dentro"
+        android:textSize="18sp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:textColor="#000" />
+
+    <!-- Cuadro LISTO -->
+    <LinearLayout
+        android:id="@+id/targetBox"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerInParent="true"
+        android:background="#A5D6A7"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tvListo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LISTO"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1B5E20" />
+    </LinearLayout>
+
+    <!-- Esfera encima del cuadro -->
+    <ImageView
+        android:id="@+id/ivSphere"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@drawable/ic_circle_placeholder"
+        android:layout_centerInParent="true"
+        android:contentDescription="esfera" />
+
+    <!-- Botón cancelar -->
+    <Button
+        android:id="@+id/btnCancelSensor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cancelar"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp" />
+
+</RelativeLayout>

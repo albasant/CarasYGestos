@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Se usa RelativeLayout porque permite posicionar fácilmente los textos y botones
+en relación unos con otros (por ejemplo, “debajo de” o “centrado en” otro elemento).
+Ideal para interfaces dinámicas como el modo multijugador.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#E1F5FE">
+
+    <TextView
+        android:id="@+id/tvTeamTurn"
+        android:text="Turno: Equipo 1"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#263238"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvCardWordMulti"
+        android:text="Carta: 🤫"
+        android:textSize="28sp"
+        android:textColor="#37474F"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTeamTurn"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp" />
+
+    <TextView
+        android:id="@+id/tvTimerMulti"
+        android:text="Tiempo: 30"
+        android:textSize="20sp"
+        android:textColor="#BF360C"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvCardWordMulti"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btnNextTurn"
+        android:text="Siguiente Turno"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:backgroundTint="#64B5F6"
+        android:textColor="#FFFFFF"
+        android:layout_below="@id/tvTimerMulti"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="18dp" />
+
+    <Button
+        android:id="@+id/btnBackMulti"
+        android:text="Atrás"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:backgroundTint="#FF8A65"
+        android:textColor="#FFFFFF"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp" />
+</RelativeLayout>

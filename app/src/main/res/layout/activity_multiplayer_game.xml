@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvSessionId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sesión: XXXX"
+        android:textSize="20sp"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/tvTurnInfo"
+        android:text="Turno: A"
+        android:textSize="22sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvCardIdx"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Carta: 1/5"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <ImageView
+        android:id="@+id/ivCardMulti"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:adjustViewBounds="true"
+        android:layout_marginBottom="4dp"
+        android:src="@drawable/ic_launcher_background" />
+
+    <TextView
+        android:id="@+id/tvCardWord"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PALABRA"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:textColor="@android:color/black" />
+
+    <TextView
+        android:id="@+id/tvTimerCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Carta: 20s"
+        android:textSize="18sp"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/tvTimerRound"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ronda: 100s"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvScoreA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A: 0"
+            android:textSize="20sp"
+            android:layout_marginEnd="40dp" />
+
+        <TextView
+            android:id="@+id/tvScoreB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="B: 0"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnPalomita"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✔ Adivinó"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnChooseOrder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cambiar carta"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnStartTurn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iniciar turno"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnBackHomeMP"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menú Principal"
+        android:backgroundTint="#607D8B"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
